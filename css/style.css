@@ -1,0 +1,305 @@
+/* ================================
+   GLOBAL
+================================ */
+
+body {
+    margin: 0;
+    font-family: "Poppins", sans-serif;
+    background: #f7f9fc;
+    color: #1a1a1a;
+}
+
+/* ================================
+   HEADER
+================================ */
+
+.header {
+    background: #fff;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+}
+
+.header-inner {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 0;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.4rem;
+    font-weight: 700;
+    color: #2980b9;
+}
+
+.nav a {
+    text-decoration: none;
+    margin-left: 20px;
+    color: #555;
+    font-weight: 600;
+}
+
+.nav a:hover {
+    color: #2980b9;
+}
+
+/* ================================
+   HERO
+================================ */
+
+.hero {
+    background: #e8f3ff;
+    padding: 80px 0;
+    text-align: center;
+    position: relative;
+}
+
+.hero-inner h1 {
+    font-size: 2.5rem;
+    color: #1a3c78;
+}
+
+.hero-inner p {
+    font-size: 1.1rem;
+    color: #444;
+}
+
+.hero-img {
+    width: 100%;
+    max-height: 450px;
+    object-fit: cover;
+    border-radius: 20px;
+    margin-top: 30px;
+}
+
+/* BUTTON */
+.btn {
+    background: #2980b9;
+    color: white;
+    padding: 12px 24px;
+    border-radius: 10px;
+    text-decoration: none;
+    display: inline-block;
+    margin-top: 20px;
+    font-weight: 600;
+}
+
+.btn:hover {
+    background: #1b5c85;
+}
+
+/* ================================
+   SERVICES
+================================ */
+
+.services-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    padding-top: 20px;
+}
+
+.service-card {
+    background: white;
+    padding: 25px;
+    text-align: center;
+    border-radius: 14px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.06);
+}
+
+.service-card img {
+    height: 60px;
+}
+
+.service-card h3 {
+    margin-top: 12px;
+    color: #1b5c85;
+}
+
+/* ================================
+   ABOUT
+================================ */
+
+.about-inner {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    padding-top: 30px;
+}
+
+.about-img {
+    width: 45%;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.1);
+}
+
+.about-list li {
+    margin-top: 10px;
+    font-size: 1rem;
+}
+
+/* ================================
+   HOURS
+================================ */
+
+.hours-table {
+    width: 100%;
+    margin-top: 20px;
+    border-collapse: collapse;
+}
+
+.hours-table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+/* ================================
+   CONTACT
+================================ */
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 40px;
+}
+
+.contact-form input,
+.contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 10px;
+    border: 1px solid #ccc;
+}
+
+.map {
+    width: 100%;
+    height: 220px;
+    border-radius: 10px;
+    margin-top: 10px;
+}
+
+/* ================================
+   FOOTER
+================================ */
+
+.footer {
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+    color: #777;
+}
+
+/* ================================
+   ANIMATIONS
+================================ */
+
+.fade {
+    opacity: 1;
+    transform: none;
+    transition: 1s;
+}
+.fade.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* ==============================
+   Clinique - Cartes images
+================================ */
+
+.clinique-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.clinique-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 15px 40px rgba(0,0,0,0.4);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    cursor: pointer;
+    border: 1px solid rgba(255,255,255,0.08);
+    background: linear-gradient(145deg, #ffffff05, #00000005);
+}
+
+.clinique-card img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 20px;
+    border: 2px solid rgba(255,255,255,0.05);
+    transition: transform 0.4s ease, filter 0.4s ease;
+}
+
+.clinique-card:hover {
+    transform: translateY(-8px) scale(1.02);
+    box-shadow: 0 30px 70px rgba(41,147,255,0.35);
+}
+
+.clinique-card:hover img {
+    transform: scale(1.05);
+    filter: brightness(1.1);
+}
+
+.clinique-card::after {
+    content: attr(data-title);
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(0,0,0,0.6), rgba(0,0,0,0));
+    color: #fff;
+    font-size: 1.2rem;
+    font-weight: 600;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    padding-bottom: 12px;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    text-align: center;
+    letter-spacing: 0.5px;
+}
+
+.clinique-card:hover::after {
+    opacity: 1;
+}
+
+/* ==============================
+   Responsive
+================================ */
+
+@media (max-width: 950px) {
+    .clinique-card img {
+        height: 180px;
+    }
+}
+
+@media (max-width: 700px) {
+    .clinique-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .clinique-card img {
+        height: 160px;
+    }
+
+    .clinique-card::after {
+        font-size: 1rem;
+        padding-bottom: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .clinique-card img {
+        height: 140px;
+    }
+
+    .clinique-card::after {
+        font-size: 0.9rem;
+        padding-bottom: 8px;
+    }
+}
